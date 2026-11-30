@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=3200&pause=900&color=5EE7FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ritu+Jha+%F0%9F%91%8B;I+build+the+infrastructure+that+runs+AI;LLM+inference+%C2%B7+GPU+capacity+%C2%B7+distributed+systems" alt="Typing intro" />
 
-**Software Engineer @ Microsoft Azure AI** · ex-LinkedIn · Seattle, WA
+**Software Engineer 2 @ Microsoft Azure AI** · ex-LinkedIn · Seattle, WA
 
 <a href="https://ritu-jha.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ritu--jha.vercel.app-4d7cff?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ritu--jha/"><img src="https://img.shields.io/badge/LinkedIn-ritu--jha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
