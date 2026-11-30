@@ -57,15 +57,6 @@
 
 ---
 
-### 📊 GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ritu-jha&show_icons=true&hide_border=true&bg_color=060a18&title_color=5ee7ff&icon_color=4d7cff&text_color=9aa7d1" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ritu-jha&hide_border=true&background=060a18&ring=4d7cff&fire=5ee7ff&currStreakLabel=5ee7ff&sideLabels=9aa7d1&dates=9aa7d1&currStreakNum=eef2ff&sideNums=eef2ff" />
-</div>
-
----
-
 <div align="center">
 
 **Let's build something that scales.** 💙
