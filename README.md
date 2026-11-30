@@ -20,7 +20,6 @@
 - 🏆 Winner of **LinkedIn's AI DataHack** · published deep learning research (ICTCS 2019)
 - 🎓 M.S. Computer Science, **UC Irvine** · B.Tech + M.Tech, **IIIT Gwalior**
 - 📜 **Microsoft AI & ML Engineering Professional Certificate** · RHCE · RHCSA
-- 🎯 Open to **senior software engineering roles** in AI infrastructure and distributed systems
 
 ---
 
