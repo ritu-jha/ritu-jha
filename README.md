@@ -54,12 +54,13 @@
 
 <p align="center">
   <b>Generative AI & agents</b><br/>
+<img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/LLM_Evals-6E40C9?style=for-the-badge" alt="LLM Evals" />
 <img src="https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge" alt="AI Agents" />
 <img src="https://img.shields.io/badge/Agentic_AI-6E40C9?style=for-the-badge" alt="Agentic AI" />
 <img src="https://img.shields.io/badge/MCP-6E40C9?style=for-the-badge" alt="MCP" />
 <img src="https://img.shields.io/badge/GitHub_Copilot-6E40C9?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-6E40C9?style=for-the-badge" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/LLM_Evaluation-6E40C9?style=for-the-badge" alt="LLM Evaluation" />
 </p>
 
 <p align="center">
