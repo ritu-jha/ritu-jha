@@ -43,29 +43,35 @@
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,cpp,c,js,ts,azure,kubernetes,pytorch,tensorflow,sklearn,kafka,mongodb,mysql,grafana,prometheus,linux,git,react,nextjs,tailwind&perline=12" alt="Languages and tools" />
 </p>
 
-**AI infrastructure**<br/>
+<p align="center">
+  <b>AI infrastructure</b><br/>
 <img src="https://img.shields.io/badge/LLM_Inference-1F3A93?style=for-the-badge" alt="LLM Inference" />
 <img src="https://img.shields.io/badge/Model_Serving-1F3A93?style=for-the-badge" alt="Model Serving" />
 <img src="https://img.shields.io/badge/Multi--LoRA-1F3A93?style=for-the-badge" alt="Multi-LoRA" />
 <img src="https://img.shields.io/badge/GPU_Capacity-1F3A93?style=for-the-badge" alt="GPU Capacity" />
 <img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
 <img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge" alt="Azure OpenAI" />
+</p>
 
-**Generative AI & agents**<br/>
+<p align="center">
+  <b>Generative AI & agents</b><br/>
 <img src="https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge" alt="AI Agents" />
 <img src="https://img.shields.io/badge/Agentic_AI-6E40C9?style=for-the-badge" alt="Agentic AI" />
 <img src="https://img.shields.io/badge/MCP-6E40C9?style=for-the-badge" alt="MCP" />
 <img src="https://img.shields.io/badge/GitHub_Copilot-6E40C9?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-6E40C9?style=for-the-badge" alt="Prompt Engineering" />
 <img src="https://img.shields.io/badge/LLM_Evaluation-6E40C9?style=for-the-badge" alt="LLM Evaluation" />
+</p>
 
-**Data & distributed systems**<br/>
+<p align="center">
+  <b>Data & distributed systems</b><br/>
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
 <img src="https://img.shields.io/badge/Apache_Kafka-3A3A3A?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
 <img src="https://img.shields.io/badge/Hadoop-0E7490?style=for-the-badge&logo=apachehadoop&logoColor=white" alt="Hadoop" />
 <img src="https://img.shields.io/badge/Cosmos_DB-0E7490?style=for-the-badge" alt="Cosmos DB" />
 <img src="https://img.shields.io/badge/Orleans-0E7490?style=for-the-badge" alt="Orleans" />
 <img src="https://img.shields.io/badge/Event--Driven_Architecture-0E7490?style=for-the-badge" alt="Event-Driven Architecture" />
+</p>
 
 ---
 
